@@ -1,0 +1,101 @@
+*{
+margin:0;
+padding:0;
+border:0;
+}
+body{
+background-image: url(joanna-kosinska-RE-8WswW95o-unsplash.jpg);
+background-size: cover;
+}
+header{
+color:rgb(235, 147, 181);
+background: rgba(172, 255, 47, 0);
+padding: 25px;
+font-size:25px ;
+text-align: center;
+}
+nav{
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    font-size: 26px;
+}
+nav a{
+color: rgb(124, 117, 117);
+text-decoration: none;
+border: 2px solid rgb(124, 117, 117);
+}
+nav a:hover{
+color:rgb(235, 147, 181);
+background-color: rgb(124, 117, 117);
+}
+main{
+margin: 40px;
+padding: 2px;
+width: 90%;
+color: rgb(71, 66, 66);
+font-size:x-large;
+}
+footer{
+text-align:center;
+position: fixed;
+width: 100%;
+bottom: 0;
+}
+table{
+    border: 2px solid rgb(151, 144, 144);
+width: 100%;
+border-collapse:collapse;
+}
+thead,td{
+padding: 10px;
+text-align: 10px;
+border: 2px solid rgb(145, 133, 133);
+}
+thead{
+    background-color: rgb(124, 117, 117);
+    color: rgb(235, 147, 181);
+}
+tr:hover{
+    background-color: rgb(124, 117, 117);
+    color: rgb(235, 147, 181);
+}
+form{
+padding: 10px;
+margin: 10px;
+font-size: 29px;    
+}
+input{
+color: rgb(51, 44, 47);
+    background-color: rgb(151, 144, 144);
+    padding: 9px;
+    margin:9px ;
+    border-radius: 15px;
+    font-size: 20px;
+    margin-left: 120px;
+    width: 30%;
+}
+pre{
+margin: 0;
+padding: 20px;
+font-size: 29px;
+font-family:'Times New Roman', Times, serif;
+color: rgb(124, 117, 117);
+}
+input[type="submit"]:hover{
+background-color: rgb(68, 61, 61);
+color: rgb(235, 147, 181);
+}
+input[type="reset"]:hover{
+
+    background-color: rgb(56, 47, 47);
+    color: rgb(235, 147, 181);
+}
+/*to make it responsive website*/
+@media (max-width: 600px) {
+  nav { flex-direction: column; align-items: center; }
+  main { margin: 10px; width: auto; }
+  input { width: 90%; margin-left: 0; }
+  table { display: block; overflow-x: auto; }
+  footer { position: static; }
+}
